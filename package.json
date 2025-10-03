@@ -1,0 +1,25 @@
+{
+  "name": "gasless-stablecoin-transfers",
+  "version": "1.0.0",
+  "description": "Smart contracts for gasless ERC20 token transfers using EIP-712 signatures and meta-transactions",
+  "private": true,
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test -vvv",
+    "test:gas": "forge test --gas-report",
+    "clean": "forge clean",
+    "anvil": "anvil",
+    "deploy:local": "forge script script/Deploy.s.sol:Deploy --rpc-url http://localhost:8545 --broadcast",
+    "deploy:testnet": "forge script script/Deploy.s.sol:Deploy --rpc-url $RPC_URL --broadcast --verify"
+  },
+  "keywords": [
+    "ethereum",
+    "solidity",
+    "eip-712",
+    "meta-transactions",
+    "gasless",
+    "foundry"
+  ],
+  "author": "",
+  "license": "MIT"
+}
